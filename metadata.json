@@ -1,0 +1,7 @@
+{
+  "name": "Deterministic API Test Harness",
+  "description": "A REST API testing harness with strict context hygiene and execution isolation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
